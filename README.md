@@ -92,13 +92,6 @@ The projects above are public and documented in Portuguese.
   <img src="https://streak-stats.demolab.com?user=VitorMusachio&theme=transparent&hide_border=true" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-    <img src="./profile/snake.svg" alt="Contribution graph" />
-  </picture>
-</p>
-
 ## 🎧 Recently played
 
 <p align="center">
